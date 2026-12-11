@@ -1,5 +1,5 @@
 """Expose sample operational, replay and lineage commands to CLI and HTTP."""
-from domain import events, exports, features, labeler, rentals, windows
+from domain import events, exports, features, labeler, queue, rentals, windows
 
 VIEW = ("viewer","operator","admin")
 OPERATE = ("operator","admin")
@@ -26,11 +26,15 @@ OPERATIONS = {
     "download-training-matrix":(exports.training_matrix,OPERATE),
     "compare-training-exports":(exports.difference,OPERATE),
     "sample-correction-queue":(exports.corrections,OPERATE),
+    "register-queue-ticket":(queue.register_ticket,OPERATE),
+    "open-rental-queue-quote":(queue.open_quote,OPERATE),
+    "rental-queue-quote":(queue.lookup_quote,VIEW),
+    "record-queue-review":(queue.record_review,CONTROL),
 }
 
 NO_REPLAY = frozenset({
     "quote-history","quote-features","feature-contract-history","equipment-timeline","review-late-arrivals","watermark-book","quote-training-label",
-    "preview-sample-export","download-training-export","download-training-matrix","compare-training-exports","sample-correction-queue",
+    "preview-sample-export","download-training-export","download-training-matrix","compare-training-exports","sample-correction-queue","rental-queue-quote",
 })
 
 worker_once = exports.detect_drift
