@@ -1,0 +1,15 @@
+{
+  "initial_events":[
+    {"lane":"dispatch","kind":"checkout","rental":"RENT-ASH","quote":"QUOTE-ASH","asset":"TOOL-19","event_ref":"OUT-ASH","event_at":"09:00:00","seen_at":"09:04:00"},
+    {"lane":"dispatch","kind":"checkout","rental":"RENT-ELM","quote":"QUOTE-ELM","asset":"TOOL-19","event_ref":"OUT-ELM","event_at":"11:15:00","seen_at":"11:16:00"},
+    {"lane":"returns","kind":"returned","rental":"RENT-ELM","quote":"QUOTE-ELM","asset":"TOOL-19","event_ref":"IN-ELM","event_at":"11:55:00","seen_at":"12:00:00","anchor":"OUT-ELM"}
+  ],
+  "repair_event":{
+    "lane":"returns","kind":"returned","rental":"RENT-ASH","quote":"QUOTE-ASH","asset":"TOOL-19",
+    "event_ref":"IN-ASH-PAPER","event_at":"10:50:00","seen_at":"13:30:00","anchor":"OUT-ASH"
+  },
+  "watermarks":[
+    {"lane":"dispatch","expected_generation":0,"complete_until":"12:15:00","observed_at":"12:20:00","reference":"DISPATCH-20260417-01"},
+    {"lane":"returns","expected_generation":0,"complete_until":"12:15:00","observed_at":"12:25:00","reference":"DESK-RETURNS-20260417-01"}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "division":"石岸登高工装租赁组",
+  "date":"2026-04-17",
+  "readings":[
+    {"point_ref":"POINT-TOOL-BASE","metric":"asset_turns","subject":"TOOL-19","producer_version":1,"raw_value":57,"unit":"count","measured_at":"07:00:00","visible_at":"07:01:00"},
+    {"point_ref":"POINT-DEPOT-OLD","metric":"depot_queue","subject":"DEPOT-RED","producer_version":1,"raw_value":5,"unit":"minutes","measured_at":"07:02:00","visible_at":"07:03:00"},
+    {"point_ref":"POINT-CREW-BASE","metric":"crew_returns","subject":"CREW-ASH","producer_version":1,"raw_value":7,"unit":"count","measured_at":"07:06:00","visible_at":"07:07:00"},
+    {"point_ref":"POINT-QUEUE-SECONDS","metric":"depot_queue","subject":"DEPOT-RED","producer_version":2,"raw_value":75,"unit":"seconds","measured_at":"08:00:00","visible_at":"08:04:00"},
+    {"point_ref":"POINT-QUEUE-FUTURE","metric":"depot_queue","subject":"DEPOT-RED","producer_version":2,"raw_value":20,"unit":"seconds","measured_at":"08:35:00","visible_at":"08:36:00"},
+    {"point_ref":"POINT-TOOL-LATE","metric":"asset_turns","subject":"TOOL-19","producer_version":1,"raw_value":58,"unit":"count","measured_at":"08:05:00","visible_at":"08:45:00"},
+    {"point_ref":"POINT-TOOL-NOISE","metric":"asset_turns","subject":"TOOL-77","producer_version":7,"raw_value":2,"unit":"count","measured_at":"10:55:00","visible_at":"10:57:00","reliability":"suspect"}
+  ],
+  "orders":[
+    {"rental":"RENT-ASH","depot":"DEPOT-RED","crew":"CREW-ASH","asset":"TOOL-19","asset_class":"tower","request_at":"07:45:00","request_ref":"KIOSK-611"},
+    {"rental":"RENT-ELM","depot":"DEPOT-RED","crew":"CREW-ASH","asset":"TOOL-19","asset_class":"tower","request_at":"11:00:00","request_ref":"KIOSK-612"},
+    {"rental":"RENT-FIR","depot":"DEPOT-RED","crew":"CREW-FIR","asset":"TOOL-77","asset_class":"platform","request_at":"10:30:00","request_ref":"KIOSK-613"}
+  ],
+  "quotes":[
+    {"quote":"QUOTE-ASH-OLD","rental":"RENT-ASH","contract":1,"offered_at":"07:55:00","expires_at":"09:30:00","rental_minutes":120,"listed_cents":5700,"pickup_channel":"desk"},
+    {"quote":"QUOTE-ASH","rental":"RENT-ASH","contract":2,"offered_at":"08:15:00","expires_at":"09:30:00","rental_minutes":120,"listed_cents":5400,"pickup_channel":"qr"},
+    {"quote":"QUOTE-ELM","rental":"RENT-ELM","contract":2,"offered_at":"11:05:00","expires_at":"12:00:00","rental_minutes":60,"listed_cents":3000,"pickup_channel":"account"},
+    {"quote":"QUOTE-FIR","rental":"RENT-FIR","contract":2,"offered_at":"11:00:00","expires_at":"11:45:00","rental_minutes":30,"listed_cents":2500,"pickup_channel":"desk"}
+  ]
+}
